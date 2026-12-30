@@ -1,0 +1,5 @@
+Arithmetic progressions of exactly 19 primes
+Copyright (c) 2026 Nenad Mićić
+
+The computational checks use the data and references described in docs/method.md.
+Source code is provided under the Apache License, Version 2.0.

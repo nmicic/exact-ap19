@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="270" viewBox="0 0 1040 270" role="img" aria-labelledby="t d">
+<title id="t">Which runs contain exactly nineteen primes?</title>
+<desc id="d">Each row shows nineteen prime terms. The first run extends on the right, the second on the left. The third has a composite on each side.</desc>
+<rect width="1040" height="270" rx="14" fill="#102c3c"/>
+<g font-family="ui-sans-serif,system-ui,sans-serif" fill="#f3f6fa">
+<text x="25" y="34" font-size="16" font-weight="600">Step  9,699,690</text>
+<g text-anchor="middle" fill="#a8c9d3" font-size="15">
+<text x="322" y="34">p − d</text>
+<text x="627" y="34">p  ·  p + d  ·  …  ·  p + 18d</text>
+<text x="932" y="34">p + 19d</text></g>
+<path d="M25 51H1015M25 111H1015M25 171H1015M25 231H1015" fill="none" stroke="#315164"/>
+<text x="25" y="77" font-size="17" font-weight="600" fill="#f3f6fa">First 19 terms of AP20</text>
+<text x="25" y="98" font-family="monospace" font-size="15" fill="#c6dbe2">1424014323012131633</text>
+<path d="M375 81H932" stroke="#459990" stroke-width="2"/>
+<circle cx="375" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="403" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="431" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="459" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="487" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="515" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="543" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="571" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="599" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="627" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="655" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="683" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="711" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="739" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="767" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="795" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="823" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="851" cy="81" r="6.8" fill="#7de2c2"/>
+<circle cx="879" cy="81" r="6.8" fill="#7de2c2"/>
+<path d="M316 75l12 12m0 -12l-12 12" stroke="#ffc17a" stroke-linecap="round" stroke-width="3"/>
+<circle cx="932" cy="81" r="9" stroke="#7de2c2" stroke-width="3" fill="#102c3c"/>
+<text x="25" y="137" font-size="17" font-weight="600" fill="#f3f6fa">Last 19 terms of AP20</text>
+<text x="25" y="158" font-family="monospace" font-size="15" fill="#c6dbe2">1424014323021831323</text>
+<path d="M322 141H879" stroke="#459990" stroke-width="2"/>
+<circle cx="375" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="403" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="431" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="459" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="487" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="515" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="543" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="571" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="599" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="627" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="655" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="683" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="711" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="739" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="767" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="795" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="823" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="851" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="879" cy="141" r="6.8" fill="#7de2c2"/>
+<circle cx="322" cy="141" r="9" stroke="#7de2c2" stroke-width="3" fill="#102c3c"/>
+<path d="M926 135l12 12m0 -12l-12 12" stroke="#ffc17a" stroke-linecap="round" stroke-width="3"/>
+<text x="25" y="197" font-size="17" font-weight="600" fill="#7de2c2">Exact AP19</text>
+<text x="25" y="218" font-family="monospace" font-size="15" fill="#c6dbe2">3159249467691543593</text>
+<path d="M375 201H879" stroke="#459990" stroke-width="2"/>
+<circle cx="375" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="403" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="431" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="459" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="487" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="515" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="543" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="571" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="599" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="627" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="655" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="683" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="711" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="739" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="767" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="795" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="823" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="851" cy="201" r="6.8" fill="#7de2c2"/>
+<circle cx="879" cy="201" r="6.8" fill="#7de2c2"/>
+<path d="M316 195l12 12m0 -12l-12 12" stroke="#ffc17a" stroke-linecap="round" stroke-width="3"/>
+<path d="M926 195l12 12m0 -12l-12 12" stroke="#ffc17a" stroke-linecap="round" stroke-width="3"/>
+<circle cx="32" cy="251" r="6" fill="#7de2c2"/>
+<circle cx="199" cy="251" r="7" stroke="#7de2c2" stroke-width="2" fill="none"/>
+<path d="M380 246l10 10m0 -10l-10 10" stroke="#ffc17a" stroke-width="3"/>
+<g fill="#c6dbe2" font-size="14"><text x="48" y="256">Prime in run</text><text x="215" y="256">Extending prime</text><text x="405" y="256">Composite neighbor</text></g>
+</g></svg>

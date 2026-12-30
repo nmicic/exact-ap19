@@ -1,0 +1,5 @@
+first,last,preceding_prime,following_prime,exact
+5,23,0,1,0
+11,29,1,0,0
+41,59,0,0,1
+61,79,0,0,1

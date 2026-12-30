@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this computation and identify the revision you used."
+title: "Arithmetic progressions of exactly 19 primes"
+type: software
+authors:
+  - family-names: "Mićić"
+    given-names: "Nenad"
+    orcid: "https://orcid.org/0009-0005-6816-8621"
+license: Apache-2.0
+keywords:
+  - arithmetic progressions
+  - prime numbers
+  - computational number theory
