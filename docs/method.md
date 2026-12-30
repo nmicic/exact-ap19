@@ -2,20 +2,20 @@
 
 ## Step and endpoints
 
-Write $D=19\#=2\cdot3\cdot5\cdot7\cdot11\cdot13\cdot17\cdot19=9699690$. For $p=3159249467691543593$, the terms $p+jD$ with $0\le j\le18$ have span 174594420. The two neighbors have short composite witnesses.
+Let $D$ be the primorial `19#`. Then $D=2\cdot3\cdot5\cdot7\cdot11\cdot13\cdot17\cdot19=9699690$. For $p=3159249467691543593$, the terms $p+jD$ with $0\le j\le18$ have span 174594420. The two neighbors have short composite witnesses.
 
 ```text
 p − D   = 3159249467681843903 = 29 × 108939636816615307
 p + 19D = 3159249467875837703 = 37 ×  85385120753401019
 ```
 
-An equivalent form for checking arithmetic by hand is $(325706230579+j)\,19\#+6723083$.
+An equivalent form for checking arithmetic by hand is $D(325706230579+j)+6723083$.
 
 ### Why a smaller step cannot work
 
 If the prime start is below 19, the member at index $j=p$ is composite. If the start exceeds 19, each prime $q\le19$ must divide the step. Otherwise the first $q$ terms contain a multiple of $q$ greater than $q$.
 
-That leaves $p=19$. A smaller positive step would have to be $m\cdot17\#$ for $1\le m\le18$, since every prime below 19 must divide the step. For each of these multipliers a term at index 1 through 18 is divisible by 23, except for $m=7$ and $m=11$. For those two, respectively, indices 2 and 6 give multiples of 43 and 29. [The test suite](../tests/test_search.py) checks this finite calculation. The attained minimum agrees with [A033188](https://oeis.org/A033188).
+That leaves $p=19$. Every prime below 19 must divide the step. Their product is the primorial `17#`, equal to $D/19$. A smaller positive step must therefore have the form $mD/19$ for $1\le m\le18$. For each of these multipliers a term at index 1 through 18 is divisible by 23, except for $m=7$ and $m=11$. For those two, respectively, indices 2 and 6 give multiples of 43 and 29. [The test suite](../tests/test_search.py) checks this finite calculation. The attained minimum agrees with [A033188](https://oeis.org/A033188).
 
 ### Why the 19 terms are prime
 

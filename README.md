@@ -2,7 +2,7 @@
 
 **Nenad Mićić** · [ORCID](https://orcid.org/0009-0005-6816-8621) · 30 December 2026 · [Citation](CITATION.cff) · [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25793811)
 
-The least start found for an arithmetic progression of **exactly 19 primes** (AP19) at the minimum step $19\#$ is **3159249467691543593**. The step is the product of the primes through 19.
+The least start found for an arithmetic progression of **exactly 19 primes** (AP19) at the minimum step `19#` is **3159249467691543593**. The step is the product of the primes through 19.
 
 | First term | Common difference | Last term |
 |---:|---:|---:|
