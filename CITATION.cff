@@ -3,13 +3,12 @@ message: "Please cite this computation and identify the revision you used."
 title: "Arithmetic progressions of exactly 19 primes"
 type: software
 repository-code: "https://github.com/nmicic/exact-ap19"
-url: "https://github.com/nmicic/exact-ap19/tree/v1.0.0"
+url: "https://github.com/nmicic/exact-ap19/tree/v1.0.1"
 authors:
   - family-names: "Mićić"
     given-names: "Nenad"
     orcid: "https://orcid.org/0009-0005-6816-8621"
-version: "1.0.0"
-doi: "10.5281/zenodo.25793811"
+version: "1.0.1"
 date-released: 2026-12-30
 license: Apache-2.0
 abstract: >-

@@ -1,6 +1,6 @@
 # Arithmetic progressions of exactly 19 primes
 
-**Nenad Mićić** · [ORCID](https://orcid.org/0009-0005-6816-8621) · 30 December 2026 · [Citation](CITATION.cff) · [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.25793811)
+**Nenad Mićić** · [ORCID](https://orcid.org/0009-0005-6816-8621) · 30 December 2026 · [Citation](CITATION.cff) · [Zenodo](https://doi.org/10.5281/zenodo.25793810)
 
 The least start found for an arithmetic progression of **exactly 19 primes** (AP19) at the minimum step `19#` is **3159249467691543593**. The step is the product of the primes through 19.
 
@@ -60,6 +60,6 @@ Run `python3 -m unittest discover -s tests` for the regression suite. The [metho
 
 ## Citation and license
 
-Mićić, Nenad (2026). *Arithmetic progressions of exactly 19 primes* (v1.0.0). Zenodo. [10.5281/zenodo.25793811](https://doi.org/10.5281/zenodo.25793811)
+Mićić, Nenad (2026). *Arithmetic progressions of exactly 19 primes* (v1.0.1). Zenodo.
 
-[GitHub release](https://github.com/nmicic/exact-ap19/releases/tag/v1.0.0) · [All versions](https://doi.org/10.5281/zenodo.25793810) · [Apache 2.0](LICENSE)
+[GitHub release](https://github.com/nmicic/exact-ap19/releases/tag/v1.0.1) · [All versions](https://doi.org/10.5281/zenodo.25793810) · [Apache 2.0](LICENSE)
