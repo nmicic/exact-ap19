@@ -2,11 +2,23 @@ cff-version: 1.2.0
 message: "Please cite this computation and identify the revision you used."
 title: "Arithmetic progressions of exactly 19 primes"
 type: software
+repository-code: "https://github.com/nmicic/exact-ap19"
+url: "https://github.com/nmicic/exact-ap19/tree/v1.0.0"
 authors:
   - family-names: "Mićić"
     given-names: "Nenad"
     orcid: "https://orcid.org/0009-0005-6816-8621"
+version: "1.0.0"
+date-released: 2026-12-30
 license: Apache-2.0
+abstract: >-
+  The least start found for an arithmetic progression of exactly 19 primes
+  at the minimum step 19# (9699690) is 3159249467691543593. The last term
+  is 3159249467866138013. A Python verifier checks the primality certificate
+  and both composite neighbors. A PARI/GP audit reconstructs the starts
+  from 18-term tails and compares the reported results of two searches.
+  Minimality relies on the published ordinary minimum and completeness of
+  the two searches, which share a sieve.
 keywords:
   - arithmetic progressions
   - prime numbers
